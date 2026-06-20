@@ -1,0 +1,24 @@
+{
+  "name": "beep",
+  "author": "kanna",
+  "version": "1.0.0",
+  "keywords": ["pebble-app", "chime", "casio", "hourly"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Beep",
+    "uuid": "fdf0b985-8abb-4553-8b23-a3ddb846c2d9",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [],
+    "resources": {
+      "media": []
+    }
+  }
+}

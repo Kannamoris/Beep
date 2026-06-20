@@ -1,0 +1,11 @@
+# Pebble build output
+build/
+*.pbw
+.lock-waf*
+
+# Zig
+.zig-cache/
+zig-out/
+
+# misc
+*.map
